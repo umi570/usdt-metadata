@@ -1,0 +1,37 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "description": "Tether USD (USDT) is a cryptocurrency with a value meant to mirror the value of the U.S. dollar.",
+  "image": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB/logo.svg",
+  "external_url": "https://tether.to",
+  "attributes": [
+    {
+      "trait_type": "Network",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Stablecoin"
+    },
+    {
+      "trait_type": "Backing",
+      "value": "USD"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB/logo.svg",
+        "type": "image/svg+xml"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "BAbNFMTWRHvErmDG8cthUpgiHNxStXmsww2ZxQ1s8PaY",
+        "verified": false,
+        "share": 100
+      }
+    ]
+  }
+}
